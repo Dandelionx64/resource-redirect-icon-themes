@@ -531,6 +531,15 @@ If you like my icon packs please follow and support [my work](https://www.devian
   </tr>
   <tr>
     <td>
+      <a href="Resource%20Redirect%20themes/Flat%20Material.zip">Flat Material</a>
+    </td>
+    <td align="center">
+      <a href="Previews/Flat%20Material.png"><img src="Previews/Flat%20Material.png"
+                                                                                                                              width=580></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
       <a href="https://github.com/niivu/resource-redirect-icon-themes/blob/main/Resource%20Redirect%20themes/Fluent.zip">Fluent</a>
     </td>
     <td rowspan="3">
