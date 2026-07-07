@@ -89,6 +89,13 @@ If you are experiencing issues with this mod, please [open an issue](https://git
 
 If you like my icon packs please follow and support [my work](https://www.deviantart.com/niivu).
 
+## UI Icon Bundles
+
+Beyond the Windows shell themes below, the repository also hosts
+[UI Icon Bundles](UI%20Icons/README.md) — 296 general-purpose UI icons
+(SVG + PNG) in 10 themes, including a Flat Material set that matches the
+Flat Material Windows theme.
+
 ## Themes
 
 > [!TIP]
